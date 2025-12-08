@@ -13,7 +13,7 @@ img: "bio-photo.jpg"
 topics:
   - Signal Processing
 ---
-[Access thesis here](http://hdl.handle.net/10754/673899){:target="_blank"}
+[On Kaust Repository](http://hdl.handle.net/10754/673899){:target="_blank"}
 
 **Abstract** Channel State Information (CSI) refers to a set of measurements used to characterize a radio communication link. Radio infrastructure collects CSI and derives useful metrics that indicate changes to modulation and coding to be made to improve the link performance (e.g. throughput, reliability). The CSI, however, has a wider potential use. It contains an environment-specific signature that can be used to extract information about users’ position and activity.
 

@@ -15,7 +15,7 @@ topics:
   - Robotics
   - Deep Learning
 ---
-<!-- [Access paper here](https://ieeexplore.ieee.org/document/11091462){:target="_blank"} -->
+On [IEEE Xplore](https://ieeexplore.ieee.org/document/11091462){:target="_blank"} and on [arXiv](https://arxiv.org/abs/2412.20397)
 
 **Abstract** We propose a decentralized, learning-based framework for dynamic coalition formation in Multi-Robot Task Allocation (MRTA). Our approach extends MAPPO by integrating spatial action maps, robot motion planning, intention sharing, and task allocation revision to enable effective and adaptive coalition formation. Extensive simulation studies confirm the effectiveness of our model, enabling each robot to rely solely on local information to learn timely revisions of task selections and form coalitions with other robots to complete collaborative tasks. The results also highlight the proposed framework's ability to handle large robot populations and adapt to scenarios with diverse task sets.
 
