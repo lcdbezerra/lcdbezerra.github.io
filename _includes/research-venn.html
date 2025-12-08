@@ -1,0 +1,61 @@
+{% include base_path %}
+
+<div class="research-venn-container">
+  <!-- <h2 class="research-venn-title">Research Topics</h2> -->
+  <div id="venn-diagram" class="venn-diagram-wrapper" style="overflow: hidden;">
+    <svg id="venn-svg" class="venn-svg"></svg>
+    <div id="venn-content" class="venn-content"></div>
+  </div>
+</div>
+
+<script id="publications-data" type="application/json">
+[
+  {% for pub in site.publications %}
+    {
+      "title": {{ pub.title | jsonify }},
+      "authors": {{ pub.authors | jsonify }},
+      "summary": {{ pub.summary | jsonify }},
+      "date": {{ pub.date | jsonify }},
+      "venue": {{ pub.venue | jsonify }},
+      {% if pub.citation_html %}"citation_html": {{ pub.citation_html | jsonify }},{% endif %}
+      "paperurl": {{ pub.paperurl | jsonify }},
+      "permalink": {{ pub.permalink | jsonify }},
+      "topics": {{ pub.topics | jsonify }}
+    }{% unless forloop.last %},{% endunless %}
+  {% endfor %}
+]
+</script>
+
+<script id="custom-points-data" type="application/json">
+[
+  {
+    "id": "interests",
+    "title": "Current Interests",
+    "text": "This is a custom point with some text.",
+    "x": -7.5,
+    "y": 5,
+    "color": "#DDD",
+    "dashed": false
+  },
+  {
+    "id": "drones",
+    "title": "Multi-Drone Coordination",
+    "text": "Deploying multiple Crazyflie drones for multi-robot task allocation.",
+    "x": -15,
+    "y": 0,
+    "color": "#666",
+    "dashed": true
+  },
+  {
+    "id": "marl",
+    "title": "MARL with Communications",
+    "text": "An extension of a popular MARL library to support communication between agents. Reach out if you're interested in collaborating!",
+    "text_html": "An extension of a popular MARL library to support communication between agents. <strong>Reach out if you're interested in collaborating!</strong>",
+    "x": 0,
+    "y": 0,
+    "color": "#666",
+    "dashed": true
+  }
+]
+</script>
+

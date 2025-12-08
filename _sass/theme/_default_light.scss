@@ -10,7 +10,8 @@ $light-gray                 : mix(#fff, $gray, 50%);
 $lighter-gray               : mix(#fff, $gray, 90%);
 
 /* Color codes used for the site */
-$danger-color               : #ee5f5b;
+// $danger-color               : #ee5f5b;
+$danger-color               : #c1121f;
 $info-color                 : #2f7f93;
 $notice-color               : #7a8288;
 $success-color              : #62c462;
@@ -36,9 +37,12 @@ $sidebar-screen-min-width   : 1024px;
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
-    --global-link-color                 : #52adc8;
-    --global-link-color-hover           : mix(#000, #2f7f93, 25%);
-    --global-link-color-visited         : mix(#fff, #2f7f93, 25%);  
+    // --global-link-color                 : #52adc8;
+    // --global-link-color-hover           : mix(#000, #2f7f93, 25%);
+    // --global-link-color-visited         : mix(#fff, #2f7f93, 25%); 
+    --global-link-color                 : #003566;
+    --global-link-color-hover           : mix(#000, #003566, 25%);
+    --global-link-color-visited         : mix(#fff, #003566, 25%);  
     --global-masthead-link-color        : #{$dark-gray};
     --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
     --global-text-color                 : #{$dark-gray};

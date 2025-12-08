@@ -1,13 +1,23 @@
 ---
-layout: archive
+# layout: archive
+layout: default
 title: "CV"
 permalink: /cv/
-author_profile: true
+# author_profile: true
 redirect_from:
   - /resume
 ---
 
 {% include base_path %}
+
+<meta http-equiv="refresh" content="0; url={{ base_path }}/files/cv.pdf">
+<script>
+  window.location.href = "{{ base_path }}/files/cv.pdf";
+</script>
+
+<p>If you are not redirected automatically, <a href="{{ base_path }}/files/cv.pdf">click here to view the CV</a>.</p>
+
+<!--
 
 Education
 ======
@@ -62,3 +72,5 @@ Teaching
 Service and leadership
 ======
 * Currently signed in to 43 different slack teams
+
+-->
