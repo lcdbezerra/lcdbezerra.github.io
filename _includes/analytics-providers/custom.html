@@ -1,3 +1,11 @@
 <!-- start custom analytics snippet -->
 
+{% if site.analytics.goatcounter.code %}
+  <!-- GoatCounter: privacy-friendly, cookieless analytics.
+       Dashboard: https://{{ site.analytics.goatcounter.code }}.goatcounter.com
+       count.js skips localhost/private IPs, so `bundle exec jekyll serve` is not tracked. -->
+  <script data-goatcounter="https://{{ site.analytics.goatcounter.code }}.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+{% endif %}
+
 <!-- end custom analytics snippet -->
