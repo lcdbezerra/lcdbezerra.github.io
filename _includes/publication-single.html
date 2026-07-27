@@ -26,14 +26,22 @@
       </div>
     {% endif %} -->
     {% if post.img %}
+      {% if post.img.src contains "://" %}
+        {% capture img_src %}{{ post.img.src }}{% endcapture %}
+      {% else %}
+        {% capture img_src %}{{ post.img.src | prepend: "/images/" | prepend: base_path }}{% endcapture %}
+      {% endif %}
       <div class="">
-        <img src=
-          {% if post.img.src contains "://" %}
-            "{{ post.img.src }}"
-          {% else %}
-            "{{ post.img.src | prepend: "/images/" | prepend: base_path }}"
-          {% endif %}
-          alt="" style="width: {{ post.img.width | default: 50 }}%;">
+        {%- comment -%}
+          px_width/px_height are the image's intrinsic pixel size. They only supply the
+          aspect ratio (the % width below still governs layout), which lets the browser
+          reserve the right box height before the image loads and avoids layout shift.
+          The first entry loads eagerly since it is above the fold.
+        {%- endcomment -%}
+        <img src="{{ img_src }}"
+          {% if post.img.px_width and post.img.px_height %}width="{{ post.img.px_width }}" height="{{ post.img.px_height }}"{% endif %}
+          loading="{% if forloop.index0 == 0 %}eager{% else %}lazy{% endif %}" decoding="async"
+          alt="" style="width: {{ post.img.width | default: 50 }}%; height: auto;">
       </div>
     {% endif %}
 

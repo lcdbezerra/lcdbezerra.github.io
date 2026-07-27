@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(magick /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/ral_1600.png -crop 620x200+20+0 +repage /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/crop_png.png)",
+      "Bash(magick /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/ral_1600.webp -crop 620x200+20+0 +repage /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/crop_webp.png)",
+      "Bash(magick /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/ral_1600_q.png -crop 620x200+20+0 +repage /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/crop_q.png)",
+      "Bash(magick /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/ral_1600.png -define webp:lossless=true -strip /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/ral_ll.webp)",
+      "Bash(magick /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/ral_1600.png -quality 95 -strip /private/tmp/claude-1869838349/-Users-camaral-code-lcdbezerra-github-io/1103abb0-1d40-44b0-9d82-bfd444ca1f13/scratchpad/imgtest/ral_q95.webp)",
+      "Bash(magick images/me.jpg -resize 400x -strip -quality 85 images/me.webp)",
+      "Bash(sips -g pixelWidth -g pixelHeight images/me.webp)"
+    ]
+  }
+}

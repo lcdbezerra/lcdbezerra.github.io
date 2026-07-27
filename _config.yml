@@ -23,7 +23,7 @@ repository               : "lcdbezerra/lcdbezerra.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "me.jpg"
+  avatar           : "me.webp"
   name             : "Lucas C. D. Bezerra"
   pronouns         : # example: "she/her"  
   bio              : "Ph.D. Candidate @ KAUST | Multi-Agent Systems | MARL"

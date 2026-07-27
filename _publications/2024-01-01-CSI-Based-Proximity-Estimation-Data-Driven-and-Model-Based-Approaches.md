@@ -10,8 +10,10 @@ paperurl: 'https://ieeexplore.ieee.org/document/10345646'
 citation: ' <u>Lucas Bezerra</u>,  Nour Kouzayha,  Hesham Elsawy,  Ahmed Bader,  Tareq Al-Naffouri, &quot;CSI-Based Proximity Estimation: Data-Driven and Model-Based Approaches.&quot; IEEE Open Journal of the Communications Society, 2024.'
 citation_html: ' <u>Lucas Bezerra</u>,  Nour Kouzayha,  Hesham Elsawy,  Ahmed Bader,  Tareq Al-Naffouri, &quot;CSI-Based Proximity Estimation: Data-Driven and Model-Based Approaches.&quot; IEEE Open Journal of the Communications Society, 2024.'
 img:
-  src: "publications/ieee_csi_diag.png"
+  src: "publications/ieee_csi_diag.webp"
   width: 80
+  px_width: 1225
+  px_height: 397
 topics:
   - Signal Processing
   - Deep Learning

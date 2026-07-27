@@ -9,8 +9,10 @@ venue: 'IEEE Robotics and Automation Letters'
 paperurl: 'https://ieeexplore.ieee.org/document/11091462'
 citation: ' Lucas Bezerra,  Ataide Santos,  Shinkyu Park, &quot;Learning Policies for Dynamic Coalition Formation in Multi-Robot Task Allocation.&quot; IEEE Robotics and Automation Letters, 2025.'
 img: 
-  src: 'publications/ral_diag.png'
+  src: 'publications/ral_diag.webp'
   width: 80
+  px_width: 1600
+  px_height: 891
 topics:
   - Robotics
   - Deep Learning
