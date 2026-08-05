@@ -144,10 +144,29 @@ og_image                 :  # Social media default site image
 og_description           :  # Social media default site image description
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
+#   These feed the schema.org/Person JSON-LD block in _includes/seo.html.
 social:
-  type                   : # Person or Organization (defaults to Person)
+  type                   : "Person" # Person or Organization (defaults to Person)
   name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  # An array of links to social media profiles, emitted as schema.org `sameAs`.
+  # This is what ties this site to your Scholar/GitHub/LinkedIn identity for
+  # crawlers -- without it they cannot tell you apart from anyone of the same name.
+  links:
+    - "https://orcid.org/0000-0002-3967-4374"
+    - "https://scholar.google.com/citations?user=lgqrl9g5wY8C"
+    - "https://github.com/lcdbezerra"
+    - "https://www.linkedin.com/in/lucascdbezerra"
+    - "https://twitter.com/lcdbezerra"
+  # Remaining fields are optional; each is omitted from the JSON-LD when blank.
+  job_title              : "Ph.D. Candidate"
+  affiliation            : "King Abdullah University of Science and Technology (KAUST)"
+  affiliation_url        : "https://kaust.edu.sa"
+  knows_about:
+    - "Multi-Agent Reinforcement Learning"
+    - "Multi-Robot Systems"
+    - "Control Theory"
+    - "Deep Learning"
+    - "Signal Processing"
 
 
 # Analytics

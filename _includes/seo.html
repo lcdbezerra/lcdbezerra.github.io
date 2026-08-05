@@ -87,13 +87,45 @@
 {% endif %}
 
 {% if site.social %}
+  {% assign seo_person_description = site.social.description | default: site.author.bio %}
+  {% if site.author.avatar contains "://" %}
+    {% assign seo_person_image = site.author.avatar %}
+  {% elsif site.author.avatar %}
+    {% assign seo_person_image = site.author.avatar | prepend: "/images/" | prepend: seo_url %}
+  {% endif %}
   <script type="application/ld+json">
     {
-      "@context" : "http://schema.org",
-      "@type" : "{% if site.social.type %}{{ site.social.type }}{% else %}Person{% endif %}",
-      "name" : "{{ site.social.name | default: site.name }}",
-      "url" : {{ seo_url | jsonify }},
-      "sameAs" : {{ site.social.links | jsonify }}
+      "@context": "https://schema.org",
+      "@type": "{{ site.social.type | default: 'Person' }}",
+      "name": {{ site.social.name | default: site.name | jsonify }},
+      "url": {{ seo_url | jsonify }}
+      {%- if seo_person_description %},
+      "description": {{ seo_person_description | jsonify }}
+      {%- endif %}
+      {%- if seo_person_image %},
+      "image": {{ seo_person_image | jsonify }}
+      {%- endif %}
+      {%- if site.social.job_title %},
+      "jobTitle": {{ site.social.job_title | jsonify }}
+      {%- endif %}
+      {%- if site.author.email %},
+      "email": {{ site.author.email | prepend: "mailto:" | jsonify }}
+      {%- endif %}
+      {%- if site.social.affiliation %},
+      "affiliation": {
+        "@type": "Organization",
+        "name": {{ site.social.affiliation | jsonify }}
+        {%- if site.social.affiliation_url %},
+        "url": {{ site.social.affiliation_url | jsonify }}
+        {%- endif %}
+      }
+      {%- endif %}
+      {%- if site.social.knows_about %},
+      "knowsAbout": {{ site.social.knows_about | jsonify }}
+      {%- endif %}
+      {%- if site.social.links %},
+      "sameAs": {{ site.social.links | jsonify }}
+      {%- endif %}
     }
   </script>
 {% endif %}
