@@ -38,7 +38,7 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=lgqrl9g5wY8C"
   inspire-hep      : # URL
   impactstory      : # URL
-  # orcid            : "https://orcid.org/0000-0002-3967-4374"
+  orcid            : "https://orcid.org/0000-0002-3967-4374"
   semantic         : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL
@@ -206,6 +206,38 @@ exclude:
   - log
   - node_modules
   - package.json*
+
+  # Unused academicpages template content. Kept in the repo for reference, but
+  # not published: every one of these was live and listed in sitemap.xml, so
+  # crawlers and LLMs were ingesting "Talk 1 on Relevant Topic in Your Field"
+  # and "This is a sample PDF." as if they were real work.
+  #
+  # Sample talks/teaching/portfolio documents are suppressed via `output: false`
+  # on their collections instead -- see the `collections:` block below. Listing a
+  # collection directory here does not stop Jekyll from reading it.
+  - _pages/OLD                            # stale about.md, also claims permalink: /
+  - _pages/archive-layout-with-content.md  # theme demo pages
+  - _pages/collection-archive.html
+  - _pages/page-archive.html
+  - _pages/markdown.md
+  - _pages/non-menu-page.md
+  - _pages/talks.html                     # index pages for the sample collections
+  - _pages/teaching.html
+  - _pages/portfolio.html
+  - _pages/talkmap.html
+  - talkmap                               # leaflet assets for the sample talk map
+  - _pages/year-archive.html              # blog archives; only listed sample posts
+  - _pages/category-archive.html
+  - _pages/tag-archive.html
+  - _posts                                # "Blog Post number 1" .. 4
+  - files/paper1.pdf                      # dummy PDFs: "This is a sample PDF."
+  - files/paper2.pdf
+  - files/paper3.pdf
+  - files/slides1.pdf
+  - files/slides2.pdf
+  - files/slides3.pdf
+  - files/bibtex1.bib
+  - markdown_generator                    # local tooling, not a webpage
   - Rakefile
   - README
   - tmp
@@ -239,17 +271,20 @@ kramdown:
 
 # These settings control the types of collections used by the template
 collections:
+  # `output: false` on the three sample collections: their documents are still
+  # readable as site.<collection> but no page is generated, so they stay out of
+  # sitemap.xml. Flip back to true once real content replaces the placeholders.
   teaching:
-    output: true
+    output: false
     permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
   portfolio:
-    output: true
+    output: false
     permalink: /:collection/:path/
   talks:
-    output: true
+    output: false
     permalink: /:collection/:path/
 
 
