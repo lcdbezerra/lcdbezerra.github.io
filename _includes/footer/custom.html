@@ -16,9 +16,12 @@
     await mermaid.run({querySelector:'code.language-mermaid'});
 </script>
 
-<!-- Support for Venn Diagram (D3.js and venn.js) -->
-<script src="https://d3js.org/d3.v7.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/venn.js@0.2.20/build/venn.min.js"></script>
-<script src="{{ base_path }}/assets/js/venn-diagram.js"></script>
+<!-- Support for Venn Diagram (D3.js and venn.js).
+     defer: still run in this order, before DOMContentLoaded (which venn-diagram.js
+     waits for), but no longer block the parser - and with it count.js, which /cv/
+     waits on before redirecting to the PDF. -->
+<script defer src="https://d3js.org/d3.v7.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/venn.js@0.2.20/build/venn.min.js"></script>
+<script defer src="{{ base_path }}/assets/js/venn-diagram.js"></script>
 
 <!-- end custom footer snippets -->
