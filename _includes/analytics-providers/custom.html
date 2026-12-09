@@ -3,8 +3,11 @@
 {% if site.analytics.goatcounter.code %}
   <!-- GoatCounter: privacy-friendly, cookieless analytics.
        Dashboard: https://{{ site.analytics.goatcounter.code }}.goatcounter.com
-       count.js skips localhost/private IPs, so `bundle exec jekyll serve` is not tracked. -->
+       count.js skips localhost/private IPs, so `bundle exec jekyll serve` is not tracked.
+       A page's `goatcounter:` front matter becomes count.js settings, e.g.
+       `no_onload: true` to count manually (see _pages/cv.md). -->
   <script data-goatcounter="https://{{ site.analytics.goatcounter.code }}.goatcounter.com/count"
+          {% if page.goatcounter %}data-goatcounter-settings="{{ page.goatcounter | jsonify | escape }}"{% endif %}
           async src="//gc.zgo.at/count.js"></script>
 {% endif %}
 
